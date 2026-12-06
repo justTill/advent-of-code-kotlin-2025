@@ -62,16 +62,13 @@ fun main() {
 
         while (queue.isNotEmpty()) {
             val current = queue.removeFirst()
-
             for (button in buttons) {
                 val next = applyButton(current, button)
-
                 if (visited.add(next)) {
                     queue.add(next)
                 }
             }
         }
-
         return visited.sumOf { it.toInt() }
     }
 
