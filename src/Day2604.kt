@@ -1,5 +1,4 @@
 
-
 import kotlin.math.sqrt
 
 fun main() {
@@ -74,7 +73,6 @@ fun main() {
         val flatInput = input.joinToString("")
         return part1(listOf(flatInput))
     }
-
     val input = readInput("Day2604")
     part1(input).println()
     part2(input).println()
